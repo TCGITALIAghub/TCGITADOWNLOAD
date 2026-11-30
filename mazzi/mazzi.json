@@ -2825,115 +2825,110 @@
    ]
   },
   {
-   "id": "OP14-001",
-   "name": "Red Trafalgar Law",
+   "id": "OP18-079",
+   "name": "Black/Yellow Spandam",
    "leader": {
-    "code": "OP14-001",
-    "name": "Trafalgar Law"
+    "code": "OP18-079",
+    "name": "Spandam"
    },
    "colors": [
-    "Red"
+    "Black",
+    "Yellow"
    ],
-   "set": "EB05",
+   "set": "OP18",
    "month": "2026-11",
    "legal": true,
-   "source": "SB",
+   "source": "ChinoizeCup",
    "cards": [
     {
-     "code": "EB04-005",
-     "name": "Trafalgar Law",
-     "type": "Character",
-     "count": 3
-    },
-    {
-     "code": "EB05-001",
-     "name": "Jewelry Bonney",
+     "code": "OP18-105",
+     "name": "Spandam",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP08-118",
-     "name": "Silvers Rayleigh",
+     "code": "OP18-110",
+     "name": "Blueno",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP13-113",
+     "name": "Lilith",
      "type": "Character",
      "count": 2
     },
     {
-     "code": "OP09-009",
-     "name": "Benn.Beckman",
+     "code": "OP17-109",
+     "name": "Charlotte Pudding",
      "type": "Character",
      "count": 3
     },
     {
-     "code": "OP14-002",
-     "name": "Urouge",
+     "code": "OP12-112",
+     "name": "Baby 5",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP14-004",
-     "name": "Cavendish",
+     "code": "OP18-109",
+     "name": "Fukurou",
      "type": "Character",
-     "count": 2
+     "count": 4
     },
     {
-     "code": "OP14-009",
-     "name": "Trafalgar Law",
+     "code": "EB04-058",
+     "name": "Borsalino",
      "type": "Character",
      "count": 3
     },
     {
-     "code": "OP14-010",
-     "name": "Basil Hawkins",
+     "code": "OP18-100",
+     "name": "Kalifa",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP14-011",
-     "name": "Bartolomeo",
+     "code": "OP18-103",
+     "name": "Jabra",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP14-013",
-     "name": "Monkey.D.Luffy",
+     "code": "OP18-099",
+     "name": "Kaku",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP14-014",
-     "name": "Eustass\"Captain\"Kid",
+     "code": "OP16-119",
+     "name": "Marshall.D.Teach",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-113",
+     "name": "Rob Lucci",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP07-085",
+     "name": "Stussy",
      "type": "Character",
      "count": 2
     },
     {
-     "code": "OP15-009",
-     "name": "Koby",
-     "type": "Character",
+     "code": "OP18-116",
+     "name": "Iron Body Empty Tree",
+     "type": "Event",
+     "count": 3
+    },
+    {
+     "code": "OP14-096",
+     "name": "Ground Death",
+     "type": "Event",
      "count": 1
-    },
-    {
-     "code": "OP17-016",
-     "name": "Rakuyo",
-     "type": "Character",
-     "count": 3
-    },
-    {
-     "code": "PRB02-003",
-     "name": "Lucky.Roux",
-     "type": "Character",
-     "count": 4
-    },
-    {
-     "code": "OP14-019",
-     "name": "I Have a Plan to Take Down One of the Four Emperors!!",
-     "type": "Event",
-     "count": 4
-    },
-    {
-     "code": "ST21-017",
-     "name": "Gum-Gum Mole Pistol",
-     "type": "Event",
-     "count": 3
     }
    ]
   },
