@@ -1,6 +1,214 @@
 {
  "decks": [
   {
+   "id": "OP14-001",
+   "name": "Red Trafalgar Law",
+   "leader": {
+    "code": "OP14-001",
+    "name": "Trafalgar Law"
+   },
+   "colors": [
+    "Red"
+   ],
+   "set": "OP18",
+   "month": "2026-12",
+   "legal": true,
+   "source": "Flagship",
+   "cards": [
+    {
+     "code": "EB05-001",
+     "name": "Jewelry Bonney",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP07-005",
+     "name": "Carina",
+     "type": "Character",
+     "count": 3
+    },
+    {
+     "code": "OP13-007",
+     "name": "Ace & Sabo & Luffy",
+     "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "OP14-002",
+     "name": "Urouge",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP14-004",
+     "name": "Cavendish",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP14-007",
+     "name": "Jewelry Bonney",
+     "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "OP14-009",
+     "name": "Trafalgar Law",
+     "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "OP14-013",
+     "name": "Monkey.D.Luffy",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP15-009",
+     "name": "Koby",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP17-005",
+     "name": "Edward.Newgate",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP17-016",
+     "name": "Rakuyo",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-011",
+     "name": "Nefeltari Vivi",
+     "type": "Character",
+     "count": 3
+    },
+    {
+     "code": "PRB02-003",
+     "name": "Lucky.Roux",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP14-019",
+     "name": "I Have a Plan to Take Down One of the Four Emperors!!",
+     "type": "Event",
+     "count": 4
+    },
+    {
+     "code": "ST21-017",
+     "name": "Gum-Gum Mole Pistol",
+     "type": "Event",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "OP18-022",
+   "name": "Green Monkey.D.Luffy",
+   "leader": {
+    "code": "OP18-022",
+    "name": "Monkey.D.Luffy"
+   },
+   "colors": [
+    "Green"
+   ],
+   "set": "OP18",
+   "month": "2026-12",
+   "legal": true,
+   "source": "Extra Grand Battle",
+   "cards": [
+    {
+     "code": "EB02-017",
+     "name": "Nami",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "EB05-012",
+     "name": "Camie",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP17-023",
+     "name": "Nami",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-025",
+     "name": "Gonbe",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-027",
+     "name": "Zoro & Sogeking",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-028",
+     "name": "Chimney",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-031",
+     "name": "Nico Robin",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP18-036",
+     "name": "Monkey.D.Luffy",
+     "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP07-036",
+     "name": "Demonic Aura Nine-Sword Style Asura Demon Nine Flash",
+     "type": "Event",
+     "count": 3
+    },
+    {
+     "code": "OP12-037",
+     "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game",
+     "type": "Event",
+     "count": 2
+    },
+    {
+     "code": "OP16-039",
+     "name": "Gum-Gum Twin Jet Pistol",
+     "type": "Event",
+     "count": 4
+    },
+    {
+     "code": "OP17-038",
+     "name": "I Think He's Seen an Ugly Future...",
+     "type": "Event",
+     "count": 3
+    },
+    {
+     "code": "OP18-038",
+     "name": "Shoot Down That Flag.",
+     "type": "Event",
+     "count": 2
+    },
+    {
+     "code": "OP18-039",
+     "name": "Gum-Gum Giant Axe",
+     "type": "Event",
+     "count": 4
+    }
+   ]
+  },
+  {
    "id": "OP18-041",
    "name": "Blue Ms. All Sunday",
    "leader": {
@@ -233,25 +441,13 @@
     "Purple"
    ],
    "set": "OP18",
-   "month": "2026-11",
+   "month": "2026-12",
    "legal": true,
-   "source": "ChinoizeCup",
+   "source": "Final Filippine",
    "cards": [
     {
      "code": "EB02-017",
      "name": "Nami",
-     "type": "Character",
-     "count": 4
-    },
-    {
-     "code": "OP18-070",
-     "name": "Tom",
-     "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP18-061",
-     "name": "Iceburg",
      "type": "Character",
      "count": 4
     },
@@ -262,16 +458,16 @@
      "count": 4
     },
     {
-     "code": "OP18-031",
-     "name": "Nico Robin",
-     "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP18-072",
-     "name": "The Franky Family",
+     "code": "OP18-027",
+     "name": "Zoro & Sogeking",
      "type": "Character",
      "count": 4
+    },
+    {
+     "code": "OP18-029",
+     "name": "Tony Tony.Chopper",
+     "type": "Character",
+     "count": 2
     },
     {
      "code": "OP18-034",
@@ -280,20 +476,44 @@
      "count": 4
     },
     {
-     "code": "OP18-118",
-     "name": "Monkey.D.Luffy",
+     "code": "OP18-061",
+     "name": "Iceburg",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP17-022",
-     "name": "Shanks",
+     "code": "OP18-070",
+     "name": "Tom",
      "type": "Character",
-     "count": 4
+     "count": 1
+    },
+    {
+     "code": "OP18-072",
+     "name": "The Franky Family",
+     "type": "Character",
+     "count": 3
+    },
+    {
+     "code": "OP18-118",
+     "name": "Monkey.D.Luffy",
+     "type": "Character",
+     "count": 2
     },
     {
      "code": "OP09-078",
      "name": "Gum-Gum Giant",
+     "type": "Event",
+     "count": 3
+    },
+    {
+     "code": "OP15-078",
+     "name": "Mamaragan",
+     "type": "Event",
+     "count": 3
+    },
+    {
+     "code": "OP18-038",
+     "name": "Shoot Down That Flag.",
      "type": "Event",
      "count": 2
     },
@@ -301,7 +521,7 @@
      "code": "OP18-075",
      "name": "Thousand Sunny",
      "type": "Stage",
-     "count": 4
+     "count": 2
     },
     {
      "code": "OP18-076",
@@ -443,15 +663,21 @@
     "Green"
    ],
    "set": "OP18",
-   "month": "2026-11",
+   "month": "2026-12",
    "legal": true,
-   "source": "ChinoizeCup",
+   "source": "Final Thailandia",
    "cards": [
     {
      "code": "EB02-017",
      "name": "Nami",
      "type": "Character",
      "count": 4
+    },
+    {
+     "code": "EB04-002",
+     "name": "Jewelry Bonney",
+     "type": "Character",
+     "count": 2
     },
     {
      "code": "EB04-007",
@@ -472,16 +698,10 @@
      "count": 4
     },
     {
-     "code": "OP14-022",
-     "name": "Usopp",
-     "type": "Character",
-     "count": 2
-    },
-    {
      "code": "OP14-031",
      "name": "Nami",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "OP15-032",
@@ -490,16 +710,16 @@
      "count": 2
     },
     {
+     "code": "OP17-022",
+     "name": "Shanks",
+     "type": "Character",
+     "count": 2
+    },
+    {
      "code": "OP18-026",
      "name": "Sanji",
      "type": "Character",
      "count": 4
-    },
-    {
-     "code": "OP18-027",
-     "name": "Zoro & Sogeking",
-     "type": "Character",
-     "count": 2
     },
     {
      "code": "OP18-031",
@@ -511,18 +731,24 @@
      "code": "OP18-034",
      "name": "Franky",
      "type": "Character",
-     "count": 2
+     "count": 3
     },
     {
      "code": "OP18-118",
      "name": "Monkey.D.Luffy",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
-     "code": "ST21-003",
-     "name": "Sanji",
+     "code": "ST31-004",
+     "name": "Monkey.D.Luffy",
      "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "OP04-016",
+     "name": "Bad Manners Kick Course",
+     "type": "Event",
      "count": 1
     },
     {
@@ -530,12 +756,6 @@
      "name": "Charlestone",
      "type": "Event",
      "count": 4
-    },
-    {
-     "code": "OP12-037",
-     "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game",
-     "type": "Event",
-     "count": 1
     },
     {
      "code": "ST31-005",
@@ -656,16 +876,16 @@
    "colors": [
     "Black"
    ],
-   "set": "EB05",
-   "month": "2026-11",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "Regional",
+   "source": "Flagship",
    "cards": [
     {
-     "code": "OP09-083",
-     "name": "Van Augur",
+     "code": "EB05-046",
+     "name": "Yamato",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "OP09-084",
@@ -686,16 +906,10 @@
      "count": 4
     },
     {
-     "code": "OP09-090",
-     "name": "Doc Q",
-     "type": "Character",
-     "count": 4
-    },
-    {
      "code": "OP09-093",
      "name": "Marshall.D.Teach",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "OP09-095",
@@ -716,22 +930,22 @@
      "count": 4
     },
     {
+     "code": "OP17-095",
+     "name": "Roronoa Zoro",
+     "type": "Character",
+     "count": 3
+    },
+    {
+     "code": "OP18-080",
+     "name": "Van Augur",
+     "type": "Character",
+     "count": 4
+    },
+    {
      "code": "ST27-003",
      "name": "Kuzan",
      "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "ST27-005",
-     "name": "Marshall.D.Teach",
-     "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP07-096",
-     "name": "Tempest Kick",
-     "type": "Event",
-     "count": 3
+     "count": 4
     },
     {
      "code": "OP09-096",
@@ -740,10 +954,16 @@
      "count": 4
     },
     {
+     "code": "OP09-097",
+     "name": "Black Vortex",
+     "type": "Event",
+     "count": 1
+    },
+    {
      "code": "OP09-098",
      "name": "Black Hole",
      "type": "Event",
-     "count": 3
+     "count": 2
     },
     {
      "code": "OP09-099",
@@ -1115,22 +1335,16 @@
    "colors": [
     "Blue"
    ],
-   "set": "EB05",
-   "month": "2026-11",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "SB",
+   "source": "ShopEvent",
    "cards": [
     {
      "code": "EB05-021",
      "name": "Alvida",
      "type": "Character",
      "count": 4
-    },
-    {
-     "code": "EB05-028",
-     "name": "Boa Hancock",
-     "type": "Character",
-     "count": 2
     },
     {
      "code": "OP09-048",
@@ -1151,10 +1365,10 @@
      "count": 4
     },
     {
-     "code": "OP12-049",
-     "name": "Buggy",
+     "code": "OP10-045",
+     "name": "Cavendish",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "OP16-056",
@@ -1163,22 +1377,34 @@
      "count": 4
     },
     {
-     "code": "P-084",
-     "name": "Buggy",
+     "code": "OP17-054",
+     "name": "Miss Buckingham Stussy",
      "type": "Character",
      "count": 1
     },
     {
-     "code": "ST25-001",
-     "name": "Alvida",
+     "code": "OP18-047",
+     "name": "Mr.1(Daz.Bonez)",
      "type": "Character",
-     "count": 3
+     "count": 2
+    },
+    {
+     "code": "OP18-051",
+     "name": "Mr.4 & Miss.MerryChristmas",
+     "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "OP18-053",
+     "name": "Mr.7 & Miss.Father'sDay",
+     "type": "Character",
+     "count": 4
     },
     {
      "code": "ST25-002",
      "name": "Cabaji",
      "type": "Character",
-     "count": 4
+     "count": 2
     },
     {
      "code": "ST25-003",
@@ -1193,20 +1419,14 @@
      "count": 4
     },
     {
-     "code": "EB02-030",
-     "name": "And That's When Somebody Makes Fun of Their Friend's Dream!!!!",
-     "type": "Event",
-     "count": 2
-    },
-    {
-     "code": "OP06-058",
-     "name": "Gravity Blade Raging Tiger",
-     "type": "Event",
-     "count": 2
-    },
-    {
      "code": "OP09-057",
      "name": "Cross Guild",
+     "type": "Event",
+     "count": 4
+    },
+    {
+     "code": "OP18-059",
+     "name": "I Pray For Your Success.",
      "type": "Event",
      "count": 4
     }
@@ -1974,14 +2194,14 @@
     "Green",
     "Yellow"
    ],
-   "set": "EB05",
-   "month": "2026-11",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "HeroinesCup",
+   "source": "Flagship",
    "cards": [
     {
-     "code": "EB04-018",
-     "name": "Megalo",
+     "code": "EB04-058",
+     "name": "Borsalino",
      "type": "Character",
      "count": 2
     },
@@ -2001,7 +2221,7 @@
      "code": "EB05-052",
      "name": "Gloriosa",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "EB05-055",
@@ -2010,16 +2230,10 @@
      "count": 4
     },
     {
-     "code": "EB05-056",
-     "name": "Nico Olvia",
-     "type": "Character",
-     "count": 2
-    },
-    {
      "code": "EB05-057",
      "name": "Nojiko",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "OP09-106",
@@ -2028,10 +2242,10 @@
      "count": 4
     },
     {
-     "code": "OP13-031",
-     "name": "Trafalgar Law",
+     "code": "OP12-112",
+     "name": "Baby 5",
      "type": "Character",
-     "count": 2
+     "count": 3
     },
     {
      "code": "OP13-113",
@@ -2043,7 +2257,7 @@
      "code": "OP17-022",
      "name": "Shanks",
      "type": "Character",
-     "count": 2
+     "count": 4
     },
     {
      "code": "OP17-109",
@@ -2055,7 +2269,7 @@
      "code": "OP17-112",
      "name": "Charlotte Linlin",
      "type": "Character",
-     "count": 4
+     "count": 2
     },
     {
      "code": "OP17-114",
@@ -2064,10 +2278,16 @@
      "count": 4
     },
     {
+     "code": "OP18-031",
+     "name": "Nico Robin",
+     "type": "Character",
+     "count": 4
+    },
+    {
      "code": "OP14-118",
      "name": "You'll Frighten Me... ♡",
      "type": "Event",
-     "count": 3
+     "count": 2
     }
    ]
   },
@@ -2836,51 +3056,51 @@
     "Yellow"
    ],
    "set": "OP18",
-   "month": "2026-11",
+   "month": "2026-12",
    "legal": true,
-   "source": "ChinoizeCup",
+   "source": "Flagship",
    "cards": [
     {
-     "code": "OP18-105",
-     "name": "Spandam",
+     "code": "EB05-051",
+     "name": "Ahiru",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP18-110",
-     "name": "Blueno",
+     "code": "OP16-119",
+     "name": "Marshall.D.Teach",
      "type": "Character",
      "count": 4
-    },
-    {
-     "code": "OP13-113",
-     "name": "Lilith",
-     "type": "Character",
-     "count": 2
     },
     {
      "code": "OP17-109",
      "name": "Charlotte Pudding",
      "type": "Character",
+     "count": 4
+    },
+    {
+     "code": "OP17-112",
+     "name": "Charlotte Linlin",
+     "type": "Character",
      "count": 3
     },
     {
-     "code": "OP12-112",
-     "name": "Baby 5",
+     "code": "OP17-114",
+     "name": "Sweet 3 Generals",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP18-109",
-     "name": "Fukurou",
+     "code": "OP18-098",
+     "name": "Onigumo",
      "type": "Character",
-     "count": 4
+     "count": 1
     },
     {
-     "code": "EB04-058",
-     "name": "Borsalino",
+     "code": "OP18-099",
+     "name": "Kaku",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "OP18-100",
@@ -2895,16 +3115,34 @@
      "count": 4
     },
     {
-     "code": "OP18-099",
-     "name": "Kaku",
+     "code": "OP18-104",
+     "name": "Strawberry",
+     "type": "Character",
+     "count": 1
+    },
+    {
+     "code": "OP18-105",
+     "name": "Spandam",
      "type": "Character",
      "count": 4
     },
     {
-     "code": "OP16-119",
-     "name": "Marshall.D.Teach",
+     "code": "OP18-106",
+     "name": "Doberman",
      "type": "Character",
-     "count": 4
+     "count": 1
+    },
+    {
+     "code": "OP18-111",
+     "name": "Momonga",
+     "type": "Character",
+     "count": 1
+    },
+    {
+     "code": "OP18-112",
+     "name": "Yamakaji",
+     "type": "Character",
+     "count": 1
     },
     {
      "code": "OP18-113",
@@ -2913,22 +3151,16 @@
      "count": 4
     },
     {
-     "code": "OP07-085",
-     "name": "Stussy",
-     "type": "Character",
-     "count": 2
-    },
-    {
      "code": "OP18-116",
      "name": "Iron Body Empty Tree",
      "type": "Event",
-     "count": 3
+     "count": 4
     },
     {
-     "code": "OP14-096",
-     "name": "Ground Death",
+     "code": "OP18-117",
+     "name": "Buster Call",
      "type": "Event",
-     "count": 1
+     "count": 2
     }
    ]
   },
@@ -2943,14 +3175,20 @@
     "Red",
     "Black"
    ],
-   "set": "EB05",
-   "month": "2026-10",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "ChinoizeCup",
+   "source": "BCGFest",
    "cards": [
     {
      "code": "EB04-007",
      "name": "Roronoa Zoro",
+     "type": "Character",
+     "count": 2
+    },
+    {
+     "code": "EB05-006",
+     "name": "Miss Buckingham Stussy",
      "type": "Character",
      "count": 2
     },
@@ -2964,13 +3202,19 @@
      "code": "EB05-047",
      "name": "Ripley",
      "type": "Character",
-     "count": 3
+     "count": 4
+    },
+    {
+     "code": "OP01-016",
+     "name": "Nami",
+     "type": "Character",
+     "count": 2
     },
     {
      "code": "OP15-088",
      "name": "Pirates Docking Six",
      "type": "Character",
-     "count": 3
+     "count": 2
     },
     {
      "code": "OP17-080",
@@ -2979,28 +3223,22 @@
      "count": 4
     },
     {
+     "code": "OP17-081",
+     "name": "Gerd",
+     "type": "Character",
+     "count": 2
+    },
+    {
      "code": "OP17-082",
      "name": "Sanji",
      "type": "Character",
-     "count": 3
-    },
-    {
-     "code": "OP17-083",
-     "name": "Jinbe",
-     "type": "Character",
-     "count": 2
+     "count": 4
     },
     {
      "code": "OP17-084",
      "name": "Tony Tony.Chopper",
      "type": "Character",
      "count": 2
-    },
-    {
-     "code": "OP17-086",
-     "name": "Nami",
-     "type": "Character",
-     "count": 4
     },
     {
      "code": "OP17-087",
@@ -3033,26 +3271,14 @@
      "count": 3
     },
     {
-     "code": "ST01-011",
-     "name": "Brook",
+     "code": "OP18-092",
+     "name": "Roronoa Zoro",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "OP04-016",
      "name": "Bad Manners Kick Course",
-     "type": "Event",
-     "count": 1
-    },
-    {
-     "code": "OP14-096",
-     "name": "Ground Death",
-     "type": "Event",
-     "count": 1
-    },
-    {
-     "code": "OP17-096",
-     "name": "I'm Luffy!! The Man Who Will Be King of the Pirates!!",
      "type": "Event",
      "count": 2
     }
@@ -3177,10 +3403,10 @@
     "Red",
     "Green"
    ],
-   "set": "EB05",
-   "month": "2026-10",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "Rumble League #14",
+   "source": "Regional",
    "cards": [
     {
      "code": "EB02-017",
@@ -3192,7 +3418,7 @@
      "code": "EB04-002",
      "name": "Jewelry Bonney",
      "type": "Character",
-     "count": 4
+     "count": 2
     },
     {
      "code": "OP01-016",
@@ -3207,6 +3433,12 @@
      "count": 4
     },
     {
+     "code": "PRB02-005",
+     "name": "Monkey.D.Luffy",
+     "type": "Character",
+     "count": 3
+    },
+    {
      "code": "ST21-014",
      "name": "Monkey.D.Luffy",
      "type": "Character",
@@ -3216,7 +3448,7 @@
      "code": "ST30-012",
      "name": "Monkey.D.Luffy",
      "type": "Character",
-     "count": 4
+     "count": 3
     },
     {
      "code": "ST31-001",
@@ -3225,26 +3457,26 @@
      "count": 4
     },
     {
+     "code": "OP01-055",
+     "name": "You Can Be My Samurai!!",
+     "type": "Event",
+     "count": 2
+    },
+    {
      "code": "OP04-016",
      "name": "Bad Manners Kick Course",
      "type": "Event",
      "count": 4
     },
     {
-     "code": "OP06-017",
-     "name": "Meteor-Strike of Love",
+     "code": "OP05-038",
+     "name": "Charlestone",
      "type": "Event",
      "count": 1
     },
     {
-     "code": "OP06-018",
-     "name": "Gum-Gum King Kong Gatling",
-     "type": "Event",
-     "count": 1
-    },
-    {
-     "code": "OP12-018",
-     "name": "Color of the Supreme King Haki",
+     "code": "OP10-018",
+     "name": "Ten-Layer Igloo",
      "type": "Event",
      "count": 2
     },
@@ -3258,13 +3490,7 @@
      "code": "OP13-040",
      "name": "I Know You're Strong... So I'll Go All Out from the Very Start!!!",
      "type": "Event",
-     "count": 2
-    },
-    {
-     "code": "OP14-019",
-     "name": "I Have a Plan to Take Down One of the Four Emperors!!",
-     "type": "Event",
-     "count": 2
+     "count": 1
     },
     {
      "code": "OP17-017",
@@ -3273,10 +3499,10 @@
      "count": 3
     },
     {
-     "code": "ST21-017",
-     "name": "Gum-Gum Mole Pistol",
+     "code": "OP18-038",
+     "name": "Shoot Down That Flag.",
      "type": "Event",
-     "count": 1
+     "count": 3
     },
     {
      "code": "ST31-005",
@@ -3297,8 +3523,8 @@
     "Red",
     "Purple"
    ],
-   "set": "EB05",
-   "month": "2026-11",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
    "source": "ChinoizeCup",
    "cards": [
@@ -3312,7 +3538,7 @@
      "code": "EB04-002",
      "name": "Jewelry Bonney",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "EB04-007",
@@ -3336,25 +3562,13 @@
      "code": "OP05-067",
      "name": "Zoro-Juurou",
      "type": "Character",
-     "count": 3
+     "count": 2
     },
     {
      "code": "OP05-119",
      "name": "Monkey.D.Luffy",
      "type": "Character",
      "count": 4
-    },
-    {
-     "code": "OP09-004",
-     "name": "Shanks",
-     "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP09-118",
-     "name": "Gol.D.Roger",
-     "type": "Character",
-     "count": 1
     },
     {
      "code": "OP17-074",
@@ -3372,19 +3586,19 @@
      "code": "ST18-001",
      "name": "Uso-Hachi",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "ST21-003",
      "name": "Sanji",
      "type": "Character",
-     "count": 1
+     "count": 2
     },
     {
      "code": "OP09-078",
      "name": "Gum-Gum Giant",
      "type": "Event",
-     "count": 3
+     "count": 4
     },
     {
      "code": "OP15-078",
@@ -3411,16 +3625,16 @@
     "Red",
     "Purple"
    ],
-   "set": "EB05",
-   "month": "2026-11",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "HeroinesCup",
+   "source": "SB",
    "cards": [
     {
      "code": "EB04-007",
      "name": "Roronoa Zoro",
      "type": "Character",
-     "count": 2
+     "count": 1
     },
     {
      "code": "EB05-004",
@@ -3432,13 +3646,13 @@
      "code": "OP09-004",
      "name": "Shanks",
      "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
-     "code": "OP10-062",
-     "name": "Violet",
+     "code": "OP10-063",
+     "name": "Vinsmoke Sanji",
      "type": "Character",
-     "count": 2
+     "count": 4
     },
     {
      "code": "OP10-071",
@@ -3453,22 +3667,10 @@
      "count": 4
     },
     {
-     "code": "OP12-063",
-     "name": "Vinsmoke Reiju",
+     "code": "OP14-068",
+     "name": "Trebol",
      "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP15-069",
-     "name": "Nola",
-     "type": "Character",
-     "count": 2
-    },
-    {
-     "code": "OP17-065",
-     "name": "Queen",
-     "type": "Character",
-     "count": 3
+     "count": 4
     },
     {
      "code": "EB05-040",
@@ -3492,13 +3694,19 @@
      "code": "OP10-078",
      "name": "I Do Not Forgive Those Who Laugh at My Family!!!",
      "type": "Event",
-     "count": 3
+     "count": 1
+    },
+    {
+     "code": "OP12-018",
+     "name": "Color of the Supreme King Haki",
+     "type": "Event",
+     "count": 2
     },
     {
      "code": "OP13-076",
      "name": "Divine Departure",
      "type": "Event",
-     "count": 2
+     "count": 3
     },
     {
      "code": "OP14-078",
@@ -3751,17 +3959,11 @@
    "colors": [
     "Yellow"
    ],
-   "set": "EB05",
-   "month": "2026-10",
+   "set": "OP18",
+   "month": "2026-12",
    "legal": true,
-   "source": "ShopEvent",
+   "source": "Flagship EX",
    "cards": [
-    {
-     "code": "EB02-052",
-     "name": "Enel",
-     "type": "Character",
-     "count": 1
-    },
     {
      "code": "EB04-058",
      "name": "Borsalino",
@@ -3769,10 +3971,10 @@
      "count": 4
     },
     {
-     "code": "EB05-051",
-     "name": "Ahiru",
+     "code": "OP07-107",
+     "name": "Franky",
      "type": "Character",
-     "count": 3
+     "count": 2
     },
     {
      "code": "OP11-106",
@@ -3784,29 +3986,23 @@
      "code": "OP14-104",
      "name": "Gecko Moria",
      "type": "Character",
-     "count": 2
+     "count": 4
+    },
+    {
+     "code": "OP15-103",
+     "name": "Genbo",
+     "type": "Character",
+     "count": 4
     },
     {
      "code": "OP15-113",
      "name": "Roronoa Zoro",
      "type": "Character",
-     "count": 1
+     "count": 2
     },
     {
      "code": "OP16-119",
      "name": "Marshall.D.Teach",
-     "type": "Character",
-     "count": 3
-    },
-    {
-     "code": "OP17-102",
-     "name": "Charlotte Oven",
-     "type": "Character",
-     "count": 4
-    },
-    {
-     "code": "OP17-106",
-     "name": "Charlotte Smoothie",
      "type": "Character",
      "count": 4
     },
@@ -3829,20 +4025,26 @@
      "count": 4
     },
     {
-     "code": "OP17-113",
-     "name": "Streusen",
-     "type": "Character",
-     "count": 4
-    },
-    {
      "code": "OP17-114",
      "name": "Sweet 3 Generals",
      "type": "Character",
      "count": 4
     },
     {
+     "code": "EB04-059",
+     "name": "Black Rope Dragon Twister",
+     "type": "Event",
+     "count": 2
+    },
+    {
      "code": "OP06-115",
      "name": "You're the One Who Should Disappear.",
+     "type": "Event",
+     "count": 4
+    },
+    {
+     "code": "OP14-118",
+     "name": "You'll Frighten Me... ♡",
      "type": "Event",
      "count": 4
     }
