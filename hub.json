@@ -1,8 +1,8 @@
 {
   "hub": "https://hub.tcgitalia.org",
-  "version": "0.7.1",
-  "minVersion": "0.7.0",
-  "sig": "XIIoBILQOe9F70qK8bUaHJDHqOY1VzlrPwHc9bTcATwGwOVkVL2+Rd3+B3HLkEExtwodutQOJepgR2mID1NttA==",
-  "seq": 1794938736,
-  "sig2": "C2lvY+N9dwk1CDg3xk+zO11LU2uYKCHo/SN12OX57MhuDcuznIDGP4ulfyVU2UNz89l413+PiKfuQmOkY14ung=="
+  "version": "0.7.2",
+  "minVersion": "0.7.2",
+  "sig": "iwN2ubp+O++0PSk/Tk85XERMEGb5Bx6QOHrDjc00p3ZuluC1F/vkZiNxiwA7CPyitEj+PSI99vCVj1naVFrj9g==",
+  "seq": 1798050967,
+  "sig2": "R+j/PEVUYXL+WBysZ+TJvGrFkuGz9xtx+Y3kxUrwFnpGxVSXMqg+rJvZBrvAKVGOlDojnJsPrUtf+J7Bz/mlUQ=="
 }
