@@ -74,12 +74,14 @@ e premi **Usa questo indirizzo**:
 https://hub.tcgitalia.org
 ```
 
-Se compare **"Dati delle carte non aggiornati"**, premi **Aggiorna i dati delle carte** nella lobby e riprova.
+Se compare **"Dati delle carte non aggiornati"**, premi **Aggiorna i dati delle carte** in **Novità e crediti** e riprova.
 
 ## Aggiornare l'app
 
 Scarica l'ultima versione da **[Releases](../../releases/latest)** e installala sopra la vecchia: i tuoi dati e le immagini già scaricate restano.
 Con lo zip, estrai la nuova versione in una cartella nuova.
+
+Dopo l'aggiornamento, nella home apri **Novità e crediti** e premi **Aggiorna i dati delle carte**.
 
 ## I tuoi mazzi
 
@@ -94,9 +96,9 @@ Con la portatile, quando passi a una nuova versione copia la cartella `decks` ne
 Entra nel server Discord di TCGITA per trovare avversari, scambiare mazzi, chiedere aiuto e ricevere gli annunci delle nuove versioni:
 **[discord.gg/6hSnUejG33](https://discord.gg/6hSnUejG33)**
 
-Mazzi più giocati, da copiare o scaricare e importare nell'editor mazzi del simulatore: **[tcgitaliaghub.github.io/TCGITADOWNLOAD/mazzi](https://tcgitaliaghub.github.io/TCGITADOWNLOAD/mazzi/)**
+Mazzi più giocati, da copiare o scaricare e importare nell'editor mazzi del simulatore: **[mazzi.tcgitalia.org](https://mazzi.tcgitalia.org/)**
 
-Tutti i link in una pagina (download, Discord, Instagram, TikTok, Facebook): **[tcgitaliaghub.github.io/TCGITADOWNLOAD](https://tcgitaliaghub.github.io/TCGITADOWNLOAD/)**
+Tutti i link in una pagina (download, Discord, Instagram, TikTok, Facebook): **[tcgitalia.org/link](https://tcgitalia.org/link)**
 
 ## Segnalazioni e assistenza
 
